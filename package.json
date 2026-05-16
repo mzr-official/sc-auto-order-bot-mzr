@@ -1,0 +1,29 @@
+{
+  "name": "telegram-auto-order-bot-qris",
+  "version": "2.0.0",
+  "description": "Telegram Auto Order Bot with QRIS Payment System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "order",
+    "qris",
+    "payment"
+  ],
+  "author": "mzr-official",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.12.2",
+    "better-sqlite3": "^9.2.2",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
